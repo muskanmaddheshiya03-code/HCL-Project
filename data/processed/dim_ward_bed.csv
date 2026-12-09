@@ -1,0 +1,201 @@
+bed_id,ward_name,department_id,bed_type,wing
+GM-B001,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B002,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B003,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B004,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B005,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B006,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B007,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B008,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B009,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B010,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B011,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B012,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B013,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B014,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B015,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B016,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B017,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B018,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B019,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B020,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B021,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B022,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B023,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B024,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B025,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B026,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B027,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B028,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B029,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B030,GM-Ward-A,DEPT-GM,General,East Wing
+GM-B031,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B032,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B033,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B034,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B035,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B036,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B037,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B038,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B039,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B040,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B041,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B042,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B043,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B044,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B045,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B046,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B047,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B048,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B049,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B050,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B051,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B052,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B053,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B054,GM-Ward-B,DEPT-GM,General,East Wing
+GM-B055,GM-Ward-B,DEPT-GM,General,East Wing
+CARD-B001,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B002,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B003,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B004,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B005,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B006,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B007,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B008,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B009,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B010,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B011,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B012,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B013,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B014,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B015,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B016,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B017,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B018,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B019,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B020,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B021,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B022,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B023,CARD-Ward,DEPT-CARD,Telemetry,North Wing
+CARD-B024,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B025,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B026,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B027,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B028,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B029,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B030,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B031,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B032,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B033,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B034,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+CARD-B035,CCU-StepDown,DEPT-CARD,Telemetry,North Wing
+ORTH-B001,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B002,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B003,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B004,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B005,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B006,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B007,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B008,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B009,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B010,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B011,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B012,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B013,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B014,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B015,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B016,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B017,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B018,ORTH-Ward-1,DEPT-ORTH,Surgical,South Wing
+ORTH-B019,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B020,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B021,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B022,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B023,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B024,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B025,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B026,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B027,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B028,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B029,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ORTH-B030,ORTH-Ward-2,DEPT-ORTH,Surgical,South Wing
+ED-B001,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B002,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B003,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B004,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B005,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B006,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B007,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B008,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B009,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B010,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B011,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B012,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B013,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B014,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B015,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B016,ED-Obs-Unit,DEPT-ED,Observation,West Wing
+ED-B017,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B018,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B019,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B020,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B021,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B022,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B023,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B024,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B025,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B026,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B027,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B028,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B029,Trauma-Ward,DEPT-ED,Surgical,West Wing
+ED-B030,Trauma-Ward,DEPT-ED,Surgical,West Wing
+PEDS-B001,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B002,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B003,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B004,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B005,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B006,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B007,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B008,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B009,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B010,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B011,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B012,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B013,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B014,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B015,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B016,PEDS-Ward,DEPT-PEDS,Pediatric,Central Wing
+PEDS-B017,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B018,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B019,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B020,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B021,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B022,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B023,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B024,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B025,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B026,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B027,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B028,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B029,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+PEDS-B030,MAT-Ward,DEPT-PEDS,Maternity,Central Wing
+ICU-B001,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B002,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B003,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B004,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B005,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B006,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B007,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B008,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B009,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B010,MICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B011,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B012,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B013,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B014,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B015,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B016,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B017,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B018,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B019,SICU,DEPT-ICU,ICU,Tower Level 3
+ICU-B020,SICU,DEPT-ICU,ICU,Tower Level 3

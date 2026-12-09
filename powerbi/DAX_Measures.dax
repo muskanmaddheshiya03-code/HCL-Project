@@ -1,0 +1,121 @@
+// =============================================================================
+// Project 14: Hospital Admissions and Bed Occupancy Dashboard
+// File: powerbi/DAX_Measures.dax
+// Purpose: Production DAX Measures for Power BI Data Model
+// =============================================================================
+
+// --- 1. Volume & Status Measures ---
+Total Admissions =
+COUNTROWS ( fact_admissions )
+
+Discharged Stays =
+CALCULATE (
+    COUNTROWS ( fact_admissions ),
+    fact_admissions[is_open_stay] = 0
+)
+
+Active Open Inpatients =
+CALCULATE (
+    COUNTROWS ( fact_admissions ),
+    fact_admissions[is_open_stay] = 1
+)
+
+Same-Day Discharges =
+CALCULATE (
+    COUNTROWS ( fact_admissions ),
+    fact_admissions[same_day_flag] = 1
+)
+
+Same-Day Discharge Rate % =
+DIVIDE ( [Same-Day Discharges], [Total Admissions], 0 )
+
+// --- 2. Length of Stay (LOS) Measures ---
+ALOS (Discharged Days) =
+CALCULATE (
+    AVERAGE ( fact_admissions[los_days] ),
+    fact_admissions[is_open_stay] = 0
+)
+
+ALOS (All Stays Censored) =
+AVERAGE ( fact_admissions[los_days] )
+
+Median LOS (Discharged) =
+CALCULATE (
+    MEDIAN ( fact_admissions[los_days] ),
+    fact_admissions[is_open_stay] = 0
+)
+
+// --- 3. Bed Occupancy & Capacity Measures (from fact_daily_bed_census) ---
+Occupied Bed-Nights =
+SUM ( fact_daily_bed_census[occupied_beds] )
+
+Available Bed-Days =
+SUM ( fact_daily_bed_census[licensed_beds] )
+
+Bed Occupancy % =
+DIVIDE ( [Occupied Bed-Nights], [Available Bed-Days], 0 )
+
+Target Occupancy % =
+0.85
+
+Occupancy Variance vs Target =
+[Bed Occupancy %] - [Target Occupancy %]
+
+Bed Turnover Rate =
+DIVIDE (
+    [Discharged Stays],
+    SUM ( dim_department[licensed_beds] ),
+    0
+)
+
+// --- 4. Peak-Load & Surge Measures ---
+Peak-Load Days (>=85%) =
+VAR DailyAgg =
+    SUMMARIZE (
+        fact_daily_bed_census,
+        dim_date[full_date],
+        "OccPct", DIVIDE ( SUM ( fact_daily_bed_census[occupied_beds] ), SUM ( fact_daily_bed_census[licensed_beds] ), 0 )
+    )
+RETURN
+    COUNTROWS ( FILTER ( DailyAgg, [OccPct] >= 0.85 ) )
+
+Critical Surge Days (>=95%) =
+VAR DailyAgg =
+    SUMMARIZE (
+        fact_daily_bed_census,
+        dim_date[full_date],
+        "OccPct", DIVIDE ( SUM ( fact_daily_bed_census[occupied_beds] ), SUM ( fact_daily_bed_census[licensed_beds] ), 0 )
+    )
+RETURN
+    COUNTROWS ( FILTER ( DailyAgg, [OccPct] >= 0.95 ) )
+
+Peak Daily Occupancy % =
+VAR DailyAgg =
+    SUMMARIZE (
+        fact_daily_bed_census,
+        dim_date[full_date],
+        "OccPct", DIVIDE ( SUM ( fact_daily_bed_census[occupied_beds] ), SUM ( fact_daily_bed_census[licensed_beds] ), 0 )
+    )
+RETURN
+    MAXX ( DailyAgg, [OccPct] )
+
+// --- 5. Data Quality & Financial Measures ---
+Overlap Audit Alerts =
+CALCULATE (
+    COUNTROWS ( fact_admissions ),
+    fact_admissions[overlap_patient_flag] = 1 || fact_admissions[overlap_bed_flag] = 1
+)
+
+Total Inpatient Charges ($) =
+SUM ( fact_admissions[total_charge_usd] )
+
+Avg Charge per Admission ($) =
+DIVIDE ( [Total Inpatient Charges ($)], [Total Admissions], 0 )
+
+Occupancy Status Color =
+SWITCH (
+    TRUE (),
+    [Bed Occupancy %] >= 0.95, "#DC2626",
+    [Bed Occupancy %] >= 0.85, "#F59E0B",
+    "#0F766E"
+)

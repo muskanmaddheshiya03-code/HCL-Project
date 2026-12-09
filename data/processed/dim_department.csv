@@ -1,0 +1,7 @@
+department_id,department_name,clinical_division,licensed_beds,target_occupancy_pct
+DEPT-GM,General Medicine,Medical,55,85.0
+DEPT-CARD,Cardiology,Medical,35,85.0
+DEPT-ORTH,Orthopedics,Surgical,30,85.0
+DEPT-ED,Emergency & Trauma,Acute,30,85.0
+DEPT-PEDS,Pediatrics & Maternity,Women & Child,30,85.0
+DEPT-ICU,ICU / Critical Care,Critical Care,20,85.0

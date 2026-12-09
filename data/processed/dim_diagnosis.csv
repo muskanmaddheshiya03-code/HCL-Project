@@ -1,0 +1,31 @@
+diagnosis_code,diagnosis_name,icd_category,severity_tier
+A41.9,"Sepsis, Unspecified Organism",Infectious,Critical
+E11.9,Type 2 Diabetes w/ Hyperglycemia,Endocrine,Moderate
+I10,Hypertensive Crisis,Cardiovascular,Moderate
+I20.0,Unstable Angina,Cardiovascular,High
+I21.9,Acute Myocardial Infarction,Cardiovascular,Critical
+I48.9,Atrial Fibrillation,Cardiovascular,Moderate
+I50.9,Congestive Heart Failure,Cardiovascular,High
+I63.9,Acute Ischemic Stroke,Neurological,Critical
+J03.9,Acute Pediatric Tonsillitis,Respiratory,Low
+J18.9,Community-Acquired Pneumonia,Respiratory,High
+J21.9,Acute Bronchiolitis (Pediatric),Respiratory,Moderate
+J45.9,Acute Asthma Exacerbation,Respiratory,Moderate
+J96.0,Acute Respiratory Failure,Critical Care,Critical
+K52.9,Acute Gastroenteritis,Gastrointestinal,Low
+K92.2,Massive GI Hemorrhage,Gastrointestinal,Critical
+M16.1,Primary Hip Osteoarthritis (THR),Musculoskeletal,Moderate
+M17.1,Primary Knee Osteoarthritis (TKR),Musculoskeletal,Moderate
+M51.2,Lumbar Disc Herniation,Musculoskeletal,Low
+N17.9,Acute Kidney Injury,Renal,High
+N39.0,Urinary Tract Infection,Renal,Low
+O80,Normal Vaginal Delivery,Maternity,Low
+O82,Cesarean Section Delivery,Maternity,Moderate
+P59.9,Neonatal Jaundice,Neonatal,Low
+R07.9,Acute Chest Pain Observation,Acute Observation,Moderate
+R10.9,Acute Abdominal Pain,Acute Observation,Low
+R57.0,Cardiogenic Shock,Critical Care,Critical
+S06.0,Concussion / Closed Head Injury,Trauma,Moderate
+S72.0,Femoral Neck Fracture,Musculoskeletal,High
+S82.2,Tibial Shaft Fracture,Musculoskeletal,Moderate
+T14.9,Multi-Trauma Injury,Trauma,Critical

@@ -1,0 +1,21 @@
+admission_id,patient_id,department_raw,test_case_type,raw_admission_date,raw_discharge_date,iso_admission_date,iso_effective_discharge,manual_los_days,fact_los_days,sql_los_days,manual_census_nights,same_day_flag,is_open_stay,status
+ADM-000048,PAT-00626,General Medicine,Same-Day Discharge,2025-01-01,2025-01-01,2025-01-01,2025-01-01,0,0,0,0,1,0,MATCH
+ADM-000129,PAT-03709,Emergency & Trauma,Same-Day Discharge,2025-01-01,2025-01-01,2025-01-01,2025-01-01,0,0,0,0,1,0,MATCH
+ADM-000130,PAT-04114,Emergency & Trauma,Same-Day Discharge,2025-01-01,2025-01-01,2025-01-01,2025-01-01,0,0,0,0,1,0,MATCH
+ADM-000131,PAT-03462,Emergency & Trauma,Same-Day Discharge,2025-01-01,2025-01-01,2025-01-01,2025-01-01,0,0,0,0,1,0,MATCH
+ADM-013886,PAT-03198,Cardiology,Active Open Stay,2025-12-08,<NULL - Admitted>,2025-12-08,2025-12-31,23,23,23,24,0,1,MATCH
+ADM-014165,PAT-03493,ICU / Critical Care,Active Open Stay,2025-12-13,<NULL - Admitted>,2025-12-13,2025-12-31,18,18,18,19,0,1,MATCH
+ADM-014210,PAT-01527,General Medicine,Active Open Stay,2025-12-15,<NULL - Admitted>,2025-12-15,2025-12-31,16,16,16,17,0,1,MATCH
+ADM-014267,PAT-02012,General Medicine,Active Open Stay,2025-12-16,<NULL - Admitted>,2025-12-16,2025-12-31,15,15,15,16,0,1,MATCH
+ADM-014992,PAT-90301,Emergency & Trauma,Patient Overlap (Transfer),2025-06-12,2025-06-15,2025-06-12,2025-06-15,3,3,3,3,0,0,MATCH
+ADM-014993,PAT-90301,ICU / Critical Care,Patient Overlap (Transfer),2025-06-14,2025-06-19,2025-06-14,2025-06-19,5,5,5,5,0,0,MATCH
+ADM-014994,PAT-90302,Emergency & Trauma,Patient Overlap (Transfer),2025-07-12,2025-07-15,2025-07-12,2025-07-15,3,3,3,3,0,0,MATCH
+ADM-004362,PAT-00457,Cardiology,Bed Overlap (Audit),2025-04-10,2025-04-15,2025-04-10,2025-04-15,5,5,5,5,0,0,MATCH
+ADM-014986,PAT-90201,Cardiology,Bed Overlap (Audit),2025-04-10,2025-04-15,2025-04-10,2025-04-15,5,5,5,5,0,0,MATCH
+ADM-005408,PAT-03244,Cardiology,Bed Overlap (Audit),2025-05-09,2025-05-11,2025-05-09,2025-05-11,2,2,2,2,0,0,MATCH
+ADM-000225,PAT-03351,Cardiology,Long Stay (>=10d),2025-01-03,2025-01-31,2025-01-03,2025-01-31,28,28,28,28,0,0,MATCH
+ADM-000682,PAT-01753,ICU / Critical Care,Long Stay (>=10d),2025-01-12,2025-02-09,2025-01-12,2025-02-09,28,28,28,28,0,0,MATCH
+ADM-000917,PAT-00483,General Medicine,Long Stay (>=10d),2025-01-17,2025-02-14,2025-01-17,2025-02-14,28,28,28,28,0,0,MATCH
+ADM-000001,PAT-01558,General Medicine,Standard Stay,2025-01-01,01-07-2025,2025-01-01,2025-01-07,6,6,6,6,0,0,MATCH
+ADM-000002,PAT-00347,General Medicine,Standard Stay,2025-01-01,2025-01-02,2025-01-01,2025-01-02,1,1,1,1,0,0,MATCH
+ADM-000003,PAT-02895,General Medicine,Standard Stay,2025-01-01,01-02-2025,2025-01-01,2025-01-02,1,1,1,1,0,0,MATCH

@@ -1,0 +1,25 @@
+overlap_scope,entity_id,admission_id_1,department_1,bed_1,adm_date_1,eff_disc_1,admission_id_2,department_2,bed_2,adm_date_2,eff_disc_2,resolution
+PATIENT_SAME_DEPT_DUPLICATE,PAT-90201,ADM-014986,Cardiology,CARD-B003,2025-04-10,2025-04-15,ADM-014987,Cardiology,CARD-B004,2025-04-12,2025-04-16,Quarantined admission_id_2
+PATIENT_SAME_DEPT_DUPLICATE,PAT-90202,ADM-014988,Cardiology,CARD-B003,2025-05-10,2025-05-15,ADM-014989,Cardiology,CARD-B004,2025-05-12,2025-05-16,Quarantined admission_id_2
+PATIENT_SAME_DEPT_DUPLICATE,PAT-90203,ADM-014990,Cardiology,CARD-B003,2025-06-10,2025-06-15,ADM-014991,Cardiology,CARD-B004,2025-06-12,2025-06-16,Quarantined admission_id_2
+PATIENT_CROSS_DEPT_TRANSFER,PAT-90301,ADM-014992,Emergency & Trauma,ED-B020,2025-06-12,2025-06-15,ADM-014993,ICU / Critical Care,ICU-B012,2025-06-14,2025-06-19,Retained & flagged (transfer/concurrent)
+PATIENT_CROSS_DEPT_TRANSFER,PAT-90302,ADM-014994,Emergency & Trauma,ED-B020,2025-07-12,2025-07-15,ADM-014995,ICU / Critical Care,ICU-B012,2025-07-14,2025-07-19,Retained & flagged (transfer/concurrent)
+PATIENT_CROSS_DEPT_TRANSFER,PAT-90303,ADM-014996,Emergency & Trauma,ED-B020,2025-08-12,2025-08-15,ADM-014997,ICU / Critical Care,ICU-B012,2025-08-14,2025-08-19,Retained & flagged (transfer/concurrent)
+BED_DOUBLE_BOOKED,CARD-B003,ADM-004362,Cardiology,CARD-B003,2025-04-10,2025-04-15,ADM-014986,Cardiology,CARD-B003,2025-04-10,2025-04-15,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,CARD-B003,ADM-005408,Cardiology,CARD-B003,2025-05-09,2025-05-11,ADM-014988,Cardiology,CARD-B003,2025-05-10,2025-05-15,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,CARD-B003,ADM-014988,Cardiology,CARD-B003,2025-05-10,2025-05-15,ADM-005535,Cardiology,CARD-B003,2025-05-13,2025-05-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ED-B020,ADM-006592,Emergency & Trauma,ED-B020,2025-06-10,2025-06-17,ADM-014992,Emergency & Trauma,ED-B020,2025-06-12,2025-06-15,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ED-B020,ADM-014994,Emergency & Trauma,ED-B020,2025-07-12,2025-07-15,ADM-007772,Emergency & Trauma,ED-B020,2025-07-13,2025-07-15,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ED-B020,ADM-008831,Emergency & Trauma,ED-B020,2025-08-09,2025-08-15,ADM-014996,Emergency & Trauma,ED-B020,2025-08-12,2025-08-15,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ICU-B012,ADM-007111,ICU / Critical Care,ICU-B012,2025-06-24,2025-07-22,ADM-014995,ICU / Critical Care,ICU-B012,2025-07-14,2025-07-19,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B001,ADM-005641,Orthopedics,ORTH-B001,2025-05-16,2025-05-25,ADM-014998,Orthopedics,ORTH-B001,2025-05-18,2025-05-22,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B001,ADM-005641,Orthopedics,ORTH-B001,2025-05-16,2025-05-25,ADM-014999,Orthopedics,ORTH-B001,2025-05-19,2025-05-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B001,ADM-014998,Orthopedics,ORTH-B001,2025-05-18,2025-05-22,ADM-014999,Orthopedics,ORTH-B001,2025-05-19,2025-05-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B002,ADM-006833,Orthopedics,ORTH-B002,2025-06-17,2025-06-22,ADM-015000,Orthopedics,ORTH-B002,2025-06-18,2025-06-22,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B002,ADM-006833,Orthopedics,ORTH-B002,2025-06-17,2025-06-22,ADM-015001,Orthopedics,ORTH-B002,2025-06-19,2025-06-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B002,ADM-015000,Orthopedics,ORTH-B002,2025-06-18,2025-06-22,ADM-015001,Orthopedics,ORTH-B002,2025-06-19,2025-06-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B002,ADM-015001,Orthopedics,ORTH-B002,2025-06-19,2025-06-23,ADM-007009,Orthopedics,ORTH-B002,2025-06-22,2025-06-25,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B003,ADM-015002,Orthopedics,ORTH-B003,2025-07-18,2025-07-22,ADM-015003,Orthopedics,ORTH-B003,2025-07-19,2025-07-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B004,ADM-009142,Orthopedics,ORTH-B004,2025-08-17,2025-08-21,ADM-015004,Orthopedics,ORTH-B004,2025-08-18,2025-08-22,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B004,ADM-009142,Orthopedics,ORTH-B004,2025-08-17,2025-08-21,ADM-015005,Orthopedics,ORTH-B004,2025-08-19,2025-08-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
+BED_DOUBLE_BOOKED,ORTH-B004,ADM-015004,Orthopedics,ORTH-B004,2025-08-18,2025-08-22,ADM-015005,Orthopedics,ORTH-B004,2025-08-19,2025-08-23,Retained & flagged overlap_bed_flag=1 for bed-board audit
